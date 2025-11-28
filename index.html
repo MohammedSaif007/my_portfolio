@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed Saif | Web Developer</title>
+    <meta name="description" content="Portfolio of Mohammed Saif - aspiring web developer building clean, responsive, and user-friendly web experiences.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Optional Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <div class="logo">
+                <span class="logo-mark">MS</span>
+                <span class="logo-text">Mohammed Saif</span>
+            </div>
+
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="theme-toggle" aria-label="Toggle dark mode" data-theme-toggle>
+                <span class="theme-icon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="hero-kicker">Aspiring Web Developer</p>
+                    <h1>Hi, I'm <span class="accent">Mohammed Saif</span></h1>
+                    <p class="hero-subtitle">
+                        I build clean, responsive and user-friendly websites using modern web technologies.
+                        I enjoy turning ideas into interactive experiences on the web.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn primary">View My Projects</a>
+                        <a href="#contact" class="btn ghost">Contact Me</a>
+                    </div>
+                    <div class="hero-meta">
+                        <span>HTML • CSS • JavaScript • Git</span>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="avatar-ring">
+                        <div class="avatar-placeholder">
+                            <span>MS</span>
+                        </div>
+                    </div>
+                    <p class="hero-caption">
+                        Focused on learning, improving and building real-world projects.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container section-inner two-column">
+                <div>
+                    <h2 class="section-title">About Me</h2>
+                    <p>
+                        I’m a passionate Web Developer focused on building clean, responsive and user-friendly websites.
+                        I enjoy turning ideas into real projects using modern web technologies and best practices.
+                    </p>
+                    <p>
+                        Right now, I’m improving my skills in frontend development, version control, and modern tools.
+                        My goal is to become a full-stack developer and contribute to impactful projects and teams.
+                    </p>
+                </div>
+                <div class="info-cards">
+                    <div class="info-card">
+                        <h3>What I’m Learning</h3>
+                        <p>Advanced JavaScript, responsive design, UI/UX fundamentals, and real-world project workflows.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>What I Focus On</h3>
+                        <p>Writing clean, readable code, improving performance, and creating smooth user experiences.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container section-inner">
+                <h2 class="section-title">Skills</h2>
+                <p class="section-subtitle">
+                    Technologies and tools I’m currently working with and learning.
+                </p>
+                <div class="skills-grid">
+                    <div class="skills-group">
+                        <h3>Core Frontend</h3>
+                        <div class="skills-chips">
+                            <span class="skill-chip">HTML5</span>
+                            <span class="skill-chip">CSS3</span>
+                            <span class="skill-chip">JavaScript (ES6+)</span>
+                            <span class="skill-chip">Responsive Design</span>
+                        </div>
+                    </div>
+
+                    <div class="skills-group">
+                        <h3>Tools & Workflow</h3>
+                        <div class="skills-chips">
+                            <span class="skill-chip">Git & GitHub</span>
+                            <span class="skill-chip">VS Code</span>
+                            <span class="skill-chip">Chrome DevTools</span>
+                        </div>
+                    </div>
+
+                    <div class="skills-group">
+                        <h3>Learning Next</h3>
+                        <div class="skills-chips">
+                            <span class="skill-chip">React</span>
+                            <span class="skill-chip">Tailwind CSS</span>
+                            <span class="skill-chip">Node.js Basics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container section-inner">
+                <h2 class="section-title">Projects</h2>
+                <p class="section-subtitle">
+                    A few projects that reflect my learning journey and coding style.
+                </p>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card">
+                        <div class="project-header">
+                            <h3>SecureVault – Local Password Manager</h3>
+                            <span class="project-tag">JavaScript • Web App</span>
+                        </div>
+                        <p>
+                            A simple, local password manager that lets users store credentials securely in the browser,
+                            with options to add, view, and delete entries in a clean UI.
+                        </p>
+                        <ul class="project-points">
+                            <li>Built using HTML, Tailwind-inspired CSS, and vanilla JavaScript.</li>
+                            <li>Uses local storage for saving encrypted-like data on the client side.</li>
+                            <li>Focused on simple, intuitive user experience and clear code structure.</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" class="project-link disabled" aria-disabled="true">
+                                Live Demo (coming soon)
+                            </a>
+                            <a href="https://github.com/MohammedSaif007" target="_blank" class="project-link">
+                                View Code on GitHub ↗
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card">
+                        <div class="project-header">
+                            <h3>Responsive Portfolio Layout</h3>
+                            <span class="project-tag">HTML • CSS</span>
+                        </div>
+                        <p>
+                            A fully responsive personal portfolio website layout designed to showcase projects, skills,
+                            and contact details with a modern, minimal UI.
+                        </p>
+                        <ul class="project-points">
+                            <li>Mobile-first layout with flexible grid and spacing system.</li>
+                            <li>Smooth scrolling navigation and clean section structure.</li>
+                            <li>Great base template for future personal branding.</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#home" class="project-link">
+                                You are looking at it now 🙂
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card">
+                        <div class="project-header">
+                            <h3>Practice Components Collection</h3>
+                            <span class="project-tag">UI Components</span>
+                        </div>
+                        <p>
+                            A collection of small UI components like buttons, cards, and forms created while practicing
+                            modern CSS techniques.
+                        </p>
+                        <ul class="project-points">
+                            <li>Focus on reusable and clean component structure.</li>
+                            <li>Experimented with shadows, gradients, and hover states.</li>
+                            <li>Helps speed up layout and interface building for new projects.</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/MohammedSaif007" target="_blank" class="project-link">
+                                View Components on GitHub ↗
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+    <div class="container section-inner contact-modern">
+
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="section-subtitle">
+            Feel free to reach out for collaboration, opportunities, or questions.
+        </p>
+
+        <div class="contact-modern-grid">
+
+            <a class="contact-card" href="mailto:mohammedsaif.sbr@gmail.com">
+                <div class="icon">📨</div>
+
+                <div>
+                    <h3>Email</h3>
+                    <p>mohammedsaif.sbr@gmail.com</p>
+                </div>
+            </a>
+
+            <a class="contact-card" href="https://github.com/MohammedSaif007" target="_blank">
+                <div class="icon">💻</div>
+                <div>
+                    <h3>GitHub</h3>
+                    <p>github.com/MohammedSaif007</p>
+                </div>
+            </a>
+
+            <a class="contact-card" href="https://www.linkedin.com/in/mohammed-saifsbr/" target="_blank">
+                <div class="icon">🔗</div>
+                <div>
+                    <h3>LinkedIn</h3>
+                    <p>linkedin.com/in/mohammedsaif</p>
+                </div>
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© 2025 Mohammed Saif. Built with HTML, CSS & JavaScript.</p>
+            <p class="footer-small">Always learning. Always improving.</p>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
